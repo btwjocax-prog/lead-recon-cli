@@ -3,7 +3,7 @@
 Fast command-line tool (CLI) written in Python to extract publicly available corporate contacts (emails and phone numbers) and audit basic technical flaws on company websites (missing SSL/HTTPS, CMS detection, missing contact info).
 
 > **🚀 Need to extract hundreds of leads by city and niche with zero limits?**
-> Get **[LeadRecon PRO (Unlimited + Automated City/Niche Search + Windows .exe)](https://gumroad.com)** — one-time payment, no monthly fees.
+> Get **[LeadRecon PRO (Unlimited + Automated City/Niche Search + Windows .exe)]([https://gumroad.com](https://jocax.gumroad.com/l/leadrecon-pro))** — one-time payment, no monthly fees.
 
 ---
 
