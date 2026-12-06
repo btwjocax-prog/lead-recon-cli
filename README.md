@@ -8,7 +8,7 @@ Fast command-line tool (CLI) written in Python to extract publicly available cor
 
 > \*\*🚀 Need to extract hundreds of leads by city and niche with zero limits?\*\*
 
-> Get \*\*\[LeadRecon PRO (Unlimited + Automated City/Niche Search + Windows .exe)](https://jocax.gumroad.com/l/leadrecon-pro)\*\* — one-time payment, no monthly fees.
+> Get \*\*\[LeadRecon PRO (Unlimited + Automated City/Niche Search + Windows .exe)]([https://jocax.gumroad.com/l/leadrecon-pro](https://jocax.gumroad.com/l/leadrecon-pro))\*\* — one-time payment, no monthly fees.
 
 
 
